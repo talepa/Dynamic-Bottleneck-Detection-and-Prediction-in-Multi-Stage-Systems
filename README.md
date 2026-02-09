@@ -558,19 +558,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ```
 MIT License
 
-Copyright (c) 2024 [Your Name]
+Copyright (c) 2024 [Rahul Talepa]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy...
 ```
 
 
-**⭐ Star this repo if you found it helpful!**
-
-**🐛 Found a bug? [Open an issue](https://github.com/yourusername/bottleneck-detection/issues)**
-
-**💡 Have a suggestion? [Start a discussion](https://github.com/yourusername/bottleneck-detection/discussions)**
-
----
-
-Made with ❤️ and ☕ by [Your Name]
 
